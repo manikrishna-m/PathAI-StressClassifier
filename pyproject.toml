@@ -1,0 +1,26 @@
+[project]
+name = "pathai-stressclassifier"
+version = "0.0.1"
+description = "An LLM-Based Classifier for Stress-Indicative Reddit Posts"
+authors = [
+    {name = "Mani Krishna",email = "mandepudi.mk@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "pandas (>=2.3.3,<3.0.0)",
+    "matplotlib (>=3.10.7,<4.0.0)",
+    "scikit-learn (>=1.7.2,<2.0.0)",
+    "datasets (>=4.4.1,<5.0.0)",
+    "transformers (>=4.57.3,<5.0.0)"
+]
+[tool.poetry]
+package-mode = false
+
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^7.1.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
